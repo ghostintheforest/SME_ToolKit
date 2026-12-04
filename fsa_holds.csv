@@ -1,0 +1,7 @@
+FSA,Status,Affected,Release,Notes
+25S76,Partial,2020 Escape,Not released,2020 Escape remedy not released as of Nov 27; Nov 30 Teams discussion says full-hold wiki entry should be partial. Confirm other program coverage before using as final policy.
+26S28,Full,All vehicles,Not confirmed,Carried forward from supplied list; latest full-hold scope not independently verified in retrieved Teams messages.
+26S29,Escalation,MY24 P703 configuration,Not confirmed,Escalation pause applies to this specific failure subset; not a blanket repair hold.
+26B07,Partial,F-150 Lightning MY22-25,Not confirmed,Lightning MY22-25: no remedy. Mach-E MY21-24: remedy available. Mach-E build dates from Feb 24 2020 included. SVC approval required for repair orders opened Sep 17 2026 or later. Confirm current Landing Page.
+26C37,Escalation,MY26 P708: No APIM SWU after TCU,MY25 P708 fix released Nov 18 2026,MY26 P708 escalation pause confirmed Nov 20; MY25 P708 may resume normal escalation for failures or missing APIM SWUs. Not a blanket FSA hold.
+20E03,Resolved,MY20 CX482,Nov 18 2026,Software package fixed; technicians should retry FSA updates per technical instructions and escalate failures. No cache clearing required for prior unsuccessful updates.
